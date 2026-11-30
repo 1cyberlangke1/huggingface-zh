@@ -1023,8 +1023,12 @@
           "在搞副项目？我们还提供社区 GPU 资助",
 
         // 右上角用户菜单
+        "Usage & Billing": "用量与计费",
+        ZeroGPU: "ZeroGPU",
+        "Jobs Usage": "任务用量",
         "New Model": "新建模型",
         "New Dataset": "新建数据集",
+        "Usage Cost:": "用量：",
         "New Bucket": "新建存储桶",
         "New Collection": "新建收藏集",
         "Empty collection": "空收藏集",
@@ -1541,6 +1545,17 @@
 
         // 主题设置页
         "Theme Settings": "主题设置",
+
+        // 下载设置页
+        Downloads: "下载",
+        "Bandwidth used by your downloads from the Hub": "你从 Hub 下载内容所占用的带宽",
+        "Egress last 30 days": "最近30天的出站流量",
+        "Period: Last 30 days": "周期：最近30天",
+        "Only traffic routed through the HF CDN is counted.": "仅计算通过 HF CDN 路由的流量。",
+        "Last 30 days": "最近三十天",
+        Total: "总共",
+        Egress: "出站流量",
+        "0 Bytes": "0 字节",
 
         // MCP Server 设置页
         "MCP Server": "MCP 服务器",
